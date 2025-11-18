@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+clip-by-openai
+torch
+torchvision
+pillow
+numpy
+datasets
+scikit-learn
+tqdm
+requests
+python-multipart
